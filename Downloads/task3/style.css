@@ -1,0 +1,80 @@
+/* ===== Basic page setup ===== */
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #eef1f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ===== The "proper box" (card) that holds everything ===== */
+.card {
+  background: #ffffff;
+  padding: 32px 28px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(30, 40, 70, 0.12);
+  width: 320px;
+  text-align: center;
+}
+
+.card h2 {
+  margin: 0 0 18px;
+  font-size: 1.3rem;
+  color: #222;
+}
+
+/* ===== Input field ===== */
+#nameInput {
+  width: 100%;
+  box-sizing: border-box; /* so padding doesn't overflow the width */
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#nameInput:focus {
+  border-color: #4a6cf7; /* highlight on focus for accessibility */
+}
+
+/* ===== Submit button ===== */
+#submitBtn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4a6cf7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#submitBtn:hover {
+  background: #3958d9;
+}
+
+#submitBtn:disabled {
+  background: #b7c0e8;
+  cursor: not-allowed;
+}
+
+/* ===== Message paragraph ===== */
+#greeting {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  min-height: 1.4em; /* keeps layout stable even when empty */
+  color: #444;
+}
+
+/* Style applied only after a successful submit, for visual feedback */
+#greeting.submitted {
+  color: #2a8f4e;
+  font-weight: 600;
+}

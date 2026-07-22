@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h2>Say Hello 👋</h2>
+
+      <!-- Label is linked to the input via "for"/"id" for accessibility -->
+      <label for="nameInput" style="display: none">Your name</label>
+      <input
+        type="text"
+        id="nameInput"
+        placeholder="Type your name..."
+        autocomplete="off"
+      />
+
+      <button id="submitBtn" disabled>Submit</button>
+
+      <!-- aria-live tells screen readers to announce changes automatically -->
+      <p id="greeting" aria-live="polite">Waiting for your name...</p>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
