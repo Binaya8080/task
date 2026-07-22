@@ -1,0 +1,118 @@
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #eef1f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: #ffffff;
+  padding: 32px 28px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(30, 40, 70, 0.12);
+  width: 320px;
+}
+
+.card h2 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #222;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #4a6cf7;
+}
+
+/* Wrapper lets us place the show/hide button inside the input's edge */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 44px; /* leave room for the toggle button */
+}
+
+#toggleBtn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #4a6cf7;
+}
+
+/* Strength message under the password field */
+#strengthMsg {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+
+#strengthMsg.weak {
+  color: #d9534f;
+}
+#strengthMsg.strong {
+  color: #2a8f4e;
+  font-weight: 600;
+}
+#strengthMsg.tooshort {
+  color: #888;
+}
+
+#loginBtn {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4a6cf7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#loginBtn:hover:not(:disabled) {
+  background: #3958d9;
+}
+
+#loginBtn:disabled {
+  background: #b7c0e8;
+  cursor: not-allowed;
+}
+
+#resultMsg {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}

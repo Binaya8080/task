@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h2>Log In</h2>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="Enter username"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter password"
+              autocomplete="off"
+            />
+            <button type="button" id="toggleBtn">Show</button>
+          </div>
+          <!-- aria-live so screen readers announce strength changes -->
+          <div id="strengthMsg" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" id="loginBtn" disabled>Log In</button>
+        <div id="resultMsg"></div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
